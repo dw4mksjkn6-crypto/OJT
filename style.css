@@ -1,0 +1,26 @@
+body {
+    background-color: rgb(165, 126, 181);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.login {
+    background: rgb(171, 36, 36);
+    width: 250px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 1px solid rgb(70, 28, 28);
+}
+
+input {
+    width: 200px;
+    padding: 8px;
+}
+
+button {
+    width: 220px;
+    padding: 8px;
+    background: rgb(193, 84, 183);
+    color: white;
+    border: none;
+}

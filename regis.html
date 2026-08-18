@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+
+    <style>
+        body{
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .container{
+            width: 450px;
+            margin: 50px auto;
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding-bottom: 20px;
+        }
+
+        .h1{
+            background-color: brown;
+            color: white;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+            padding: 15px;
+            margin: 0;
+        }
+
+        label{
+            color: brown;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin-left: 50px;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input{
+            width: 75%;
+            height: 30px;
+            margin-left: 50px;
+            border-radius: 5px;
+            border: 1px solid gray;
+            padding-left: 8px;
+        }
+
+        .button{
+            background-color: black;
+            color: white;
+            height: 35px;
+            width: 120px;
+            border-radius: 5px;
+            border: none;
+            margin-left: 160px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .button:hover{
+            background-color: brown;
+            color: white;
+        }
+
+        p{
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        a{
+            color: brown;
+            text-decoration: none;
+        }
+
+        a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="h1">Register</h1>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password" required>
+
+            <button class="button" type="submit">Register</button>
+
+            <p>Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
